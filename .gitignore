@@ -1,0 +1,6 @@
+.venv/
+app/data/
+__pycache__/
+*.pyc
+REPORT.md
+.idea/
